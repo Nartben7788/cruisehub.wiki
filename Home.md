@@ -1,6 +1,6 @@
 ## Team Members
 
-- [Member Name 2] ([GitHub Alias])
+- [Toluwanimi Sonuga] ([nimi11])
 - [Member Name 3] ([GitHub Alias])
 - [Member Name 1] ([GitHub Alias])
 - [Member Name 4] ([GitHub Alias])
