@@ -1,7 +1,7 @@
 ## Team Members
 
 - [Toluwanimi Sonuga] ([nimi11])
-- [Member Name 3] ([GitHub Alias])
+- Samson Oderinwale (samzyconcepts)
 - [Member Name 1] ([GitHub Alias])
 - [Member Name 4] ([GitHub Alias])
 
